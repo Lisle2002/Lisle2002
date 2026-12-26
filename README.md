@@ -18,4 +18,4 @@ I build practical tools that take tedious, repetitive work off people's plates: 
 
 ### Find me
 
-[Portfolio](https://lisle2002.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicholas-lisle-ab7092370/) · [YouTube](https://www.youtube.com/@Lisle2002)
+[Portfolio](https://lisle2002.github.io/) · [LinkedIn](https://www.linkedin.com/in/nicholas-lisle-ab7092370/) · [YouTube](https://www.youtube.com/@Lisle2002) · [X](https://x.com/SneketySnek)
