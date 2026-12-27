@@ -3,7 +3,7 @@
 I build practical tools that take tedious, repetitive work off people's plates: Chrome extensions, Python utilities and websites.
 
 - B.S. in Psychology, Southeastern University (2026)
-- Starting a graduate program in cybersecurity at UCF in January 2027
+- Resuming a graduate program in cybersecurity at UCF in January 2027
 - Working mostly in HTML, JavaScript and Python
 
 ### Featured projects
